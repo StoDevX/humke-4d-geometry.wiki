@@ -14,6 +14,8 @@ All input is controlled in the control box in the top right.
 
 **[TODO: Insert image of the control box?]**
 
+All modes also have a set of built in examples you can access in this controls menu.
+
 # 2D Mode
 
 ## Cartesian Functions
@@ -59,10 +61,10 @@ TODO: Fill this in.
 
 TODO: Fill this in.
 
-## Parametric Functions
-
-TODO: Fill this in.
-
 ## Convex Hulls
 
 TODO: Fill this in.
+
+# Exercise Examples
+
+TODO: Talk about some examples of things you can see in the app as a way of understanding higher dimensions. Maybe try the ribbon rotation example?
