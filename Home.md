@@ -1,4 +1,4 @@
-The _4D Geometry Viewer_ is a web app developed at St. Olaf College to teach an undergraduate class on 4 dimensional geometry. It is built with Threejs.
+The **4D Geometry Viewer** is a web app developed at St. Olaf College to teach an undergraduate class on 4 dimensional geometry. It is built with Threejs.
 
 You can see the live app running [here](https://stodevx.github.io/humke-4d-geometry/). It is currently a work in progress.
 
