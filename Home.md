@@ -1,7 +1,8 @@
-Welcome to the humke-4d-geometry wiki!
+The _4D Geometry Viewer_ is a web app developed at St. Olaf College to teach an undergraduate class on 4 dimensional geometry. It is built with Threejs.
 
-Here is (almost) everything about humke-4d-geometry!
+You can see the live app running [here](https://stodevx.github.io/humke-4d-geometry/). It is currently a work in progress.
 
-If you want to know how to use our application, see [user manual]()!
+If you just want to see how it works, check out our [Usage]() guide for details on what it can (and cannot) do. 
 
-If you want to contribute something, see [doc for developer]()!
+If you're interested in learning how it all works, check out our [Developer Docs](). We welcome any contributions!  If you end up using it to teach a class or visualize something interesting, we'd love to hear about it. 
+
