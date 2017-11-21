@@ -1,0 +1,1 @@
+Welcome to the developer docs! Here we will show the basic structure of our application.
