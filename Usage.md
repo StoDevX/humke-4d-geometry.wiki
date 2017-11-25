@@ -2,8 +2,7 @@ Our approach to understanding 4D geometry is inspired by Edwin Abbot's [Flatland
 
 # Shortcuts
 
-* **H** - hides the UI 
-* **G** - hides the grid 
+* **G** - hides the grid & axes
 
 # Input
 
