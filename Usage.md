@@ -1,5 +1,10 @@
 Our approach to understanding 4D geometry is inspired by Edwin Abbot's [Flatland](https://en.wikipedia.org/wiki/Flatland). We've set up the app so that you can view 1D slices of 2D objects, as well as 2D slices of 3D objects, in the hopes that students will be able to make sense of the 3D slices they see of 4D objects. 
 
+# Shortcuts
+
+* **H** - hides the UI 
+* **G** - hides the grid 
+
 # Input
 
 Both 2D and 3D modes support 3 ways of input:
