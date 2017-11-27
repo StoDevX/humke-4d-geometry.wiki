@@ -144,9 +144,62 @@ But of course, we know it's not really a moving sphere. We know it's a sheared h
 
 We hope by playing around this way you get an intuition for how the structure of these higher dimensional objects look like.
 
-## Slicing Cubes
+## Slicing a Tesseract
 
+A Tesseract is a 4-dimensional cube. Images of it are popular on the web:
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Schlegel_wireframe_8-cell.png" alt="Tesseract" width="400px">
+
+_By The original uploader was <a href="https://en.wikipedia.org/wiki/User:Tomruen" class="extiw" title="wikipedia:User:Tomruen">Tomruen</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a> - Transferred from <span class="plainlinks"><a class="external text" href="//en.wikipedia.org">en.wikipedia</a></span> to Commons by <a href="//commons.wikimedia.org/wiki/User:Jalo" title="User:Jalo">Jalo</a> using <a href="https://tools.wmflabs.org/commonshelper/" class="extiw" title="toollabs:commonshelper/">CommonsHelper</a>., <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=4694970">Link</a>_
+
+It looks like a cube within a cube. It's not immediately obvious where the _inside_ and _outside_ of this 4D cube are. Looking at its 3D slices helps us find this boundary:
+
+ 
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Slicing_Tesseract.gif|alt=Slicing Tesseract]]
+
+The yellow is a hyperplane. That is an XYZ cube, with no depth along the W. It fills up all the volume in XYZ space, but it is "flat" in 4 dimensions. We're moving it along the W. Notice how we don't see anything once the hyperplane is inside the innercube.
+
+We conclude from this that the innercube is the far boundary (it looks smaller because it's further away along the W) and that _beyond that, there is nothing_. You're no longer inside the tesseract.
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Slicing_Tesseract_X.gif|alt=Slicing Tesseract]]
+
+Notice how the tesseract is bounded by what looks like a trapezoid on each side. But we know that's not really a trapezoid. The right side of the screen shows us that that is still a perfect cube. It just looks distorted because we're looking at a 4 dimensional projection on a 3D screen (which we're then looking at through a 2D screen).
+
+### Distorting the Cube 
+
+The nice thing about viewing all this in the app is that we can change it however we want! I'm going to take the first point in this tesseract:
+
+```
+(-5.0,-5.0,-5.0,-5.0)
+```
+
+And move that further along the X, so that it becomes:
+
+```
+(-9.0,-5.0,-5.0,-5.0)
+```
+
+Notice how that point now juts out. Here's **before**:
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Tesseract_Before.png|alt=Perfect Tesseract]]
+
+And **after**:
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Tesseract_After.png|alt=DistortedTesseract]]
+
+That means that as I move along the X, once I get to the edge of the boundary, I should see something appear now. Let's take a look:
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Shrinking_Cube.gif|alt=Shrinking Tesseract Slice]]
+
+It's a shrinking cube! If this looks surprising, notice that the same exact thing happens in 3D. Take a cube:
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Perfect_Square.gif|alt=Cube Slice]]
+
+Now I'm going to move one of the points up along the Y:
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Shrinking_Square.gif|alt=Shrinking Cube Slice]]
+
+And that is exactly what we see in 4D, except with one extra dimension!  Can you find more phenomenon like this? (If you do, let us know!)
 
 # Troubleshooting
 
