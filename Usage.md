@@ -88,6 +88,64 @@ For every mode, you'll always find a set of available built in examples. If you 
 
 # Cool Things to Try
 
+The app really shines when you can see the same phenomenon in different dimensions. Here's some of the cool things we've found:
+
+## Sheared Tubes
+
+If you take a sphere in 3D:
+
+```
+x^2+y^2+z^2 = 10
+```
+
+And remove the variable of the axis you're currently slicing through (the default in 3D is Y):
+
+```
+x^2+z^2 = 10
+```
+
+You get a tube:
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/3d_tube.png|alt=3D Tube]]
+
+The interesting thing about this tube is that it still _looks_ like the intersection of a sphere along the XZ slice. If you couldn't see the higher dimensional projection, you couldn't tell the difference between a tube and a sphere!
+
+Now shearing it is where things get interesting. Try moving the `x` by the missing variable:
+
+```
+(x+y)^2 + z^2 = 10
+```
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Sheared_Tube_3d.gif|alt=Sheared 3D Tube]]
+
+Now it looks like a moving circle! In fact, we can shear the tube by the `sin(y/2)` instead:
+
+```
+(x+sin(y/2))^2+z^2 = 10
+```
+
+And we get a circle that moves in a harmonic motion!
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Harmonic_Sheared_Tube_3d.gif|alt=Harmonic Sheared 3D Tube]]
+
+Now we can try the same thing in 4D. Take the hypersphere:
+
+```
+x^2+y^2+z^2+w^2 = 10
+```
+
+And remove the `w` variable. What you get will still look like a slice of a hypersphere, but we know it's actually a hypertube now! (You can verify this by looking along the other axes). 
+
+Now what happens if you move the `x` by the `sin(w/2)` ?
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Sheared_Hypertube.gif|alt=Harmonic Sheared 4D Tube]]
+
+But of course, we know it's not really a moving sphere. We know it's a sheared hypertube, whose hyperradius is the volume of that sphere, and it goes back and forth along the `w` dimension! 
+
+We hope by playing around this way you get an intuition for how the structure of these higher dimensional objects look like.
+
+## Slicing Cubes
+
 
 
 # Troubleshooting
