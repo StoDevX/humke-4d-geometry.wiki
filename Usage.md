@@ -1,5 +1,11 @@
 Our approach to understanding 4D geometry is inspired by Edwin Abbot's [Flatland](https://en.wikipedia.org/wiki/Flatland). We've set up the app so that you can view 1D slices of 2D objects, as well as 2D slices of 3D objects, in the hopes that students will be able to make sense of the 3D slices they see of 4D objects. 
 
+# Quickstart - Slicing 3D Sphere
+
+We're going to show you how to view and slice a 3D object and explain the basic features of the app in the process. 
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Sphere_Slicing.gif|alt=Slicing 3D Sphere]]
+
 # Shortcuts
 
 * **G** - hides the grid & axes
