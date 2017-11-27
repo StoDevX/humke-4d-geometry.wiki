@@ -1,10 +1,10 @@
 ## Projecting.js
 
-### CartesianShaderMesh2D
+### Projecting.prototype.CartesianShaderMesh2D
 
-### ParametricMesh2D
+### Projecting.prototype.ParametricMesh2D
 
-### ConvexHullMesh2D
+### Projecting.prototype.ConvexHullMesh2D
     Takes in an array of points in 2D space, and returns a mesh 
     object covering their convex hull, ready to be added to a scene
     Argument:
