@@ -6,9 +6,66 @@ We're going to show you how to view and slice a 3D object and explain the basic 
 
 [[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Sphere_Slicing.gif|alt=Slicing 3D Sphere]]
 
-# Shortcuts
+To do this:
 
-* **G** - hides the grid & axes
+1. Access the app at https://stodevx.github.io/humke-4d-geometry/
+2. Click on **3D** to go into the 3D world 
+3. Open up the **Viewing Controls** folder on the top right. 
+4. Drag the orange slider to move the plane of intersection.
+
+In every mode, the **left view** is a full projection view of the object. So in 3D, you're seeing a 3D object projected onto a 2D screen. In 4D you would see a 4D object, projected onto a 3D screen, which is then projected onto a 2D screen. 
+
+The **right view** is always one dimension less, and shows you the resulting slice of the plane of intersection with the object. 
+
+# Viewing Controls
+
+In any mode, you can choose which axis to fix via the drop down. If you pick **Y** in 3D, then you'll see the **XZ** plane (which covers a 10x10 area spanning the whole space) with no thickness along the Y. You can then move this plane along the Y.
+
+In 3D, this is the equivalent of being able to see what the inhabitants of flatland would see if you passed a 3D sphere through their world. First they would see a dot come into existence out of thin air, then it grows into a circle, before shrinking back down and disappearing. It's a very bizarre phenomenon to 2D beings, but we know it's just a higher dimensional shape passing through a lower dimensional plane. 
+
+Another fun one to look at is the twisted ribbon _(how to input this is explained in the section below)_.
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Twisted_Ribbon.gif|alt=Slicing a Ribbon]]
+
+Notice that a twisted structure in a higher dimension can be seen as a rotation in a lower dimension! 
+
+## Viewing Tips
+
+* You can collapse either the left or right view via the checkboxes under viewing controls.
+* **Mouse wheel** can be used to **zoom in**
+* Hold **left click** and move the mouse to **rotate the camera** (only works in 3 or more dimensions)
+* Hold **right click** and move to **pan the camera**
+* Hit the **G** key to toggle hiding the grid & axes
+
+# Input
+
+In general, you can input objects in three ways:
+
+1. **Cartesian Equations** 
+2. **Parametric Functions** 
+3. **Convex Hull** of a given set of points
+
+Click on **Shape Properties** to expand this folder and change the input. 
+
+## Cartesian Equations
+
+You can enter any kind of equation in as many variables as you have dimensions (`x` and `y` up to `z` and `w`). 
+
+In 2D, you can enter inequalities to define regions:
+
+In 3D & 4D, only equality works. But you don't have to use all the variables. For example, `x^2+y^2 = 10` makes a tube. 
+
+In 4D, you can't see the actual four-dimensional cartesian surface, but you can see its 3D slices. 
+
+Since what you're seeing in 3D and 4D is an approximation of the surface defined by the function, you can use the resolution drop down to increase the number of samples.
+
+* **Low Resolution** - good for when you're changing things up a lot. Might contain a lot of inaccuracies.
+* **Medium Resolution** - better quality than low, but things might be slower.
+* **High Resolution** - very slow. Only use when you've reached a shape you just want to visually inspect without changing. 
+
+## Built-in Examples
+
+For every mode, you'll always find a set of available built in examples. If you click on the **Builtin Examples** folder, then select any of the examples, it will populate the input fields for you. This is a great way not just to see specific shapes, but to see what's possible in the app, and modify them yourself. 
 
 # Input
 
