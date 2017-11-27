@@ -7,6 +7,7 @@
 ### Projecting.prototype.ConvexHullMesh2D
     Takes in an array of points in 2D space, and returns a mesh 
     object covering their convex hull, ready to be added to a scene
+    
     Argument:
         Array of THREE.Vector2
     Return:
