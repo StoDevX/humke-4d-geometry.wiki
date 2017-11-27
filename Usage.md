@@ -37,6 +37,11 @@ Notice that a twisted structure in a higher dimension can be seen as a rotation 
 * Hold **right click** and move to **pan the camera**
 * Hit the **G** key to toggle hiding the grid & axes
 
+There is an additional option in 2D called **Whole Shape Slicing** which allows you to see the rest of the shape you're slicing with lower opacity:
+
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Whole_Slicing.gif|alt=Viewing whole shape while slicing]]
+
+
 # Input
 
 In general, you can input objects in three ways:
@@ -53,7 +58,9 @@ You can enter any kind of equation in as many variables as you have dimensions (
 
 In 2D, you can enter inequalities to define regions:
 
-In 3D & 4D, only equality works. But you don't have to use all the variables. For example, `x^2+y^2 = 10` makes a tube. 
+[[https://github.com/StoDevX/humke-4d-geometry/blob/devel/project-resources/reports/media/Cartesian_Equations_2D.gif|alt=Drawing Cartesian Equations]]
+
+In 3D & 4D, only equality works. But you don't have to use all the variables. For example, `x^2+y^2 = 10` in 3D makes a tube. 
 
 In 4D, you can't see the actual four-dimensional cartesian surface, but you can see its 3D slices. 
 
@@ -62,6 +69,16 @@ Since what you're seeing in 3D and 4D is an approximation of the surface defined
 * **Low Resolution** - good for when you're changing things up a lot. Might contain a lot of inaccuracies.
 * **Medium Resolution** - better quality than low, but things might be slower.
 * **High Resolution** - very slow. Only use when you've reached a shape you just want to visually inspect without changing. 
+
+## Parametric Functions
+
+You get to define functions for your `x`, `y`, `z` etc.. in terms of the parameters `a` and `b`. 
+
+In 2D, `a` is the main parameter. `b` is used as a way to fill in a region. The app will take the minimum and maximum values of `b` and draw the equation at those values. Checking the **Fill Shape** box will attempt to fill in the area between them. _(Currently does not work when the shape has more than one hole)._
+
+In 3D, `a` and `b` are the main parameters used to define the surface. `c` is supposed to do the same thing in 2D, where it defines the upper and lower bound of a solid volume, but it **currently is NOT used**. 
+
+## Convex Hulls
 
 ## Built-in Examples
 
