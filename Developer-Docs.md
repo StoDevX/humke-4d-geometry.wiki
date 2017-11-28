@@ -47,7 +47,7 @@ Implementation of the marching squares/cubes algorithm.
 Contains useful functions that did not fit anywhere else.
 
 ## Libraries
-Found in src/lib
+Found in src/lib.
 
 ### [threejs](https://github.com/StoDevX/humke-4d-geometry/blob/master/src/lib/threejs)
 This folder contains all that is relate to our use of the Three.js library, including a version of Three.js and an alternative to the built in Three.js lines.
