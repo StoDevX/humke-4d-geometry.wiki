@@ -1,4 +1,4 @@
-Below are some notes about the basic structure of the app. 
+Below are some notes about the basic structure of the app. We also have a draft of an academic paper describing the main challenges we faced and how we solved them [here](https://github.com/StoDevX/humke-4d-geometry/blob/master/media/Rendering_4_Dimensional_Geometry_for_the_Web_Draft.pdf).
 
 # Overall Structure
 
